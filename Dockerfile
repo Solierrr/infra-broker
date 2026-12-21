@@ -1,4 +1,4 @@
-FROM rabbitmq:4.3.7-management-alpine
+FROM rabbitmq:4.3.8-management-alpine
 
 COPY config/rabbitmq.conf config/enabled_plugins /etc/rabbitmq/
 
